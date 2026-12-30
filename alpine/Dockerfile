@@ -9,8 +9,8 @@ RUN set -eux; \
 
 ENV PATH="${PATH}:/opt/ts3server"
 
-ARG TEAMSPEAK_VERSION=3.13.7
-ARG TEAMSPEAK_CHECKSUM=359aac972679cfd98d62af51ddaf80e674cab166e13c6a835e81759097f9ba2e
+ARG TEAMSPEAK_VERSION=3.13.9
+ARG TEAMSPEAK_CHECKSUM=82f58acdb2cffafa993d43ecc884133b9c6d59d15ec0dafcd7bbcd0d476a8510
 ARG TEAMSPEAK_URL=https://files.teamspeak-services.com/releases/server/${TEAMSPEAK_VERSION}/teamspeak3-server_linux_alpine-${TEAMSPEAK_VERSION}.tar.bz2
 
 LABEL com.teamspeak.title="TeamSpeak 3 Server"
